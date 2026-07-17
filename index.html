@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Online - Estructura y Navegación</title>
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Enlace CSS de Toastify (Obligatorio para que se vea la caja de notificación) -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+
+    <!-- Enlace a estilos personalizados (Donde crearemos el hover y los efectos del modal) -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Encabezado (Header) -->
+    <header class="bg-dark text-white py-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <!-- Nombre de la tienda / Logo -->
+        <div class="d-flex align-items-center gap-2">
+          <i class="bi bi-shop fs-3"></i>
+          <h1 class="h4 mb-0">Mi Tienda</h1>
+        </div>
+        <!-- Redes Sociales -->
+        <div class="d-flex gap-3 fs-5">
+          <a
+            href="https://facebook.com"
+            target="_blank"
+            class="text-white text-decoration-none"
+          >
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            class="text-white text-decoration-none"
+          >
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a
+            href="https://x.com"
+            target="_blank"
+            class="text-white text-decoration-none"
+          >
+            <i class="bi bi-twitter-x"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+      <div class="container">
+        <!-- Título al lado izquierdo -->
+        <span class="navbar-brand mb-0 h1">Menú</span>
+
+        <!-- Botón para pantallas móviles -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarTienda"
+          aria-controls="navbarTienda"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Opciones alineadas al lado derecho -->
+        <div class="collapse navbar-collapse" id="navbarTienda">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#seccion1">Promociones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#seccion2">Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#seccion3">Sugerir Producto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sección 1: Promociones (Carrusel) -->
+    <section id="seccion1" class="container my-4">
+      <div
+        id="carruselPromociones"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <!-- Indicadores (puntos de navegación en la parte inferior) -->
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carruselPromociones"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselPromociones"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carruselPromociones"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+
+        <!-- Diapositivas (Slides) -->
+        <div class="carousel-inner rounded shadow">
+          <!-- Diapositiva 1 -->
+          <div class="carousel-item active">
+            <!-- El div contenedor padre limita la altura de la imagen a 450px con object-fit para evitar que se deforme -->
+            <img
+              src="images/img-carrusel-01.jpg"
+              class="d-block w-100 object-fit-cover"
+              style="height: 450px"
+              alt="Promoción Laptops"
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3"
+            >
+              <h5>Laptops de Última Generación</h5>
+              <p>
+                Hasta un 20% de descuento en referencias seleccionadas para
+                potenciar tu trabajo.
+              </p>
+            </div>
+          </div>
+
+          <!-- Diapositiva 2 -->
+          <div class="carousel-item">
+            <img
+              src="images/img-carrusel-02.jpg"
+              class="d-block w-100 object-fit-cover"
+              style="height: 450px"
+              alt="Promoción Auriculares"
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3"
+            >
+              <h5>Sonido Premium Sin Cables</h5>
+              <p>
+                Descubre una experiencia de audio inmersiva con envío
+                completamente gratis.
+              </p>
+            </div>
+          </div>
+
+          <!-- Diapositiva 3 -->
+          <div class="carousel-item">
+            <img
+              src="images/img-carrusel-03.jpg"
+              class="d-block w-100 object-fit-cover"
+              style="height: 450px"
+              alt="Promoción Smartphones"
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3"
+            >
+              <h5>Renueva tu Smartphone</h5>
+              <p>
+                Equipos con tecnología de vanguardia y planes de pago diferido
+                sin intereses.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controles de navegación Izquierda y Derecha -->
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carruselPromociones"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carruselPromociones"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Sección 2: Catálogo de Productos y Barra Lateral -->
+    <section id="seccion2" class="container my-5">
+      <div class="row">
+        <!-- Barra lateral (Categorías) -->
+        <!-- col-12 en móviles, col-sm-3 en pequeños y col-md-5 en medianos -->
+        <aside class="col-12 col-sm-3 col-md-5 mb-4">
+          <div class="card border shadow-sm">
+            <div class="card-header bg-secondary text-white fw-bold">
+              Categorías
+            </div>
+            <div class="list-group list-group-flush">
+              <a href="#" class="list-group-item list-group-item-action"
+                >Comida</a
+              >
+              <a href="#" class="list-group-item list-group-item-action"
+                >Aseo</a
+              >
+              <a href="#" class="list-group-item list-group-item-action active"
+                >Electrodomésticos</a
+              >
+              <a href="#" class="list-group-item list-group-item-action"
+                >Medicamentos</a
+              >
+            </div>
+          </div>
+        </aside>
+
+        <!-- Catálogo de productos -->
+        <!-- col-12 en móviles, col-sm-9 en pequeños y col-md-7 en medianos -->
+        <main class="col-12 col-sm-9 col-md-7">
+          <!-- Distribución responsiva interna: 1 por fila en móviles, 3 en pequeños, 4 en medianos y 5 en grandes -->
+          <div
+            class="row row-cols-1 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3"
+          >
+            <!-- Producto 01 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-01.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="PC Gamer"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="PC Gamer Premium"
+                  data-bs-precio="$1.499.900"
+                  data-bs-img="images/img-producto-01.png"
+                  data-bs-desc="Un computador de escritorio de gama alta diseñado para el máximo rendimiento en videojuegos y tareas pesadas. Cuenta con refrigeración líquida."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="PC Gamer Premium"
+                    >
+                      PC Gamer Premium
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $1.499.900
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 02 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-02.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Smartphone"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Smartphone Huawei"
+                  data-bs-precio="$899.900"
+                  data-bs-img="images/img-producto-02.png"
+                  data-bs-desc="Teléfono celular inteligente con excelente sistema de cámaras Leica, pantalla OLED fluida y batería de alta capacidad con carga rápida."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Smartphone Huawei"
+                    >
+                      Smartphone Huawei
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $899.900
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 03 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-03.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Mouse Gamer"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Mouse Gamer Óptico"
+                  data-bs-precio="$59.900"
+                  data-bs-img="images/img-producto-03.png"
+                  data-bs-desc="Mouse ergonómico de alta precisión con sensor óptico de gran resolución, luces RGB programables y botones laterales adicionales."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Mouse Gamer Óptico"
+                    >
+                      Mouse Gamer Óptico
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $59.900
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 04 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-04.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Silla Oficina"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Silla Ergonómica"
+                  data-bs-precio="$249.900"
+                  data-bs-img="images/img-producto-04.png"
+                  data-bs-desc="Silla giratoria de oficina con soporte lumbar ajustable, reposabrazos cómodos y malla transpirable para soportar largas jornadas de trabajo."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Silla Ergonómica"
+                    >
+                      Silla Ergonómica
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $249.900
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 05 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-05.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Cama Doble"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Cama Doble Madera"
+                  data-bs-precio="$650.000"
+                  data-bs-img="images/img-producto-05.png"
+                  data-bs-desc="Estructura de cama matrimonial para dos plazas fabricada en madera fina y robusta. Incluye un cabecero con diseño elegante y contemporáneo."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Cama Doble Madera"
+                    >
+                      Cama Doble Madera
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $650.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 06 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-06.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Gorra"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Gorra Deportiva"
+                  data-bs-precio="$35.000"
+                  data-bs-img="images/img-producto-06.png"
+                  data-bs-desc="Gorra ligera fabricada en material transpirable de secado rápido, óptima para protegerte del sol durante tus entrenamientos físicos."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Gorra Deportiva"
+                    >
+                      Gorra Deportiva
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $35.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 07 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-07.png"
+                  class="card-img-top img-fluid p-2"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Kit Béisbol"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Kit Béisbol Completo"
+                  data-bs-precio="$120.000"
+                  data-bs-img="images/img-producto-07.png"
+                  data-bs-desc="Completo set de iniciación que incluye un bate de madera noble pulida, una pelota de béisbol oficial y un guante de cuero sintético ajustable."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Kit Béisbol Completo"
+                    >
+                      Kit Béisbol Completo
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $120.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 08 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-08.png"
+                  class="card-img-top img-fluid p-2"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Tienda Campaña"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Tienda de Campaña"
+                  data-bs-precio="$180.000"
+                  data-bs-img="images/img-producto-08.png"
+                  data-bs-desc="Tienda de campaña impermeable de fácil armado con capacidad para 4 personas. Ideal para tus excursiones al aire libre."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Tienda de Campaña"
+                    >
+                      Tienda de Campaña
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $180.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 09 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-09.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Computador iMac"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Apple iMac 21.5\""
+                  data-bs-precio="$1.850.000"
+                  data-bs-img="images/img-producto-09.png"
+                  data-bs-desc="Computadora todo-en-uno Apple con pantalla Retina de alta resolución, rendimiento fluido de almacenamiento y el intuitivo sistema macOS."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Apple iMac 21.5"
+                    >
+                      Apple iMac 21.5"
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $1.850.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 10 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-10.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Comedor"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Comedor Retro"
+                  data-bs-precio="$450.000"
+                  data-bs-img="images/img-producto-10.png"
+                  data-bs-desc="Juego de comedor redondo con mesa fabricada en madera maciza y tres sillas de diseño nórdico vintage a juego."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Comedor Retro Madera"
+                    >
+                      Comedor Retro
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $450.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 11 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-11.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="PlayStation 4"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Consola PS4 Slim"
+                  data-bs-precio="$750.000"
+                  data-bs-img="images/img-producto-11.png"
+                  data-bs-desc="Consola de videojuegos PlayStation 4 con almacenamiento interno de 1TB y un control inalámbrico DualShock 4 de alta respuesta."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Consola PS4 Slim"
+                    >
+                      Consola PS4 Slim
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $750.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 12 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-12.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Xbox One"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Consola Xbox One"
+                  data-bs-precio="$699.900"
+                  data-bs-img="images/img-producto-12.png"
+                  data-bs-desc="Consola de videojuegos y centro de entretenimiento Xbox One, con lector de discos físicos y amplio catálogo de títulos compatibles."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Consola Xbox One"
+                    >
+                      Consola Xbox One
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $699.900
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 13 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-13.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Nintendo Switch"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Switch Lite Turquesa"
+                  data-bs-precio="$620.000"
+                  data-bs-img="images/img-producto-13.png"
+                  data-bs-desc="Consola Nintendo Switch Lite optimizada para el modo de juego portátil, compacta, ligera y de diseño estilizado."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Switch Lite Turquesa"
+                    >
+                      Switch Lite Turquesa
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $620.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 14 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-14.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="NES Classic"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="NES Classic Edition"
+                  data-bs-precio="$320.000"
+                  data-bs-img="images/img-producto-14.png"
+                  data-bs-desc="Réplica en miniatura de la clásica consola NES de los 80, incluye 30 videojuegos legendarios preinstalados y un control retro cableado."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="NES Classic Edition"
+                    >
+                      NES Classic Edition
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $320.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Producto 15 -->
+            <div class="col">
+              <div class="card h-100 border shadow-sm product-card">
+                <img
+                  src="images/img-producto-15.png"
+                  class="card-img-top img-fluid p-2 product-img"
+                  style="height: 130px; object-fit: contain; cursor: pointer;"
+                  alt="Chaqueta"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto"
+                  data-bs-nombre="Rompevientos Gris"
+                  data-bs-precio="$85.000"
+                  data-bs-img="images/img-producto-15.png"
+                  data-bs-desc="Chaqueta rompevientos de material impermeable ultraligero, diseñada para actividades deportivas o climas lluviosos inesperados."
+                />
+                <div
+                  class="card-body d-flex flex-column justify-content-between p-2"
+                >
+                  <div>
+                    <h6
+                      class="card-title text-center text-truncate m-0"
+                      style="font-size: 0.85rem"
+                      title="Chaqueta Rompevientos"
+                    >
+                      Rompevientos Gris
+                    </h6>
+                    <p
+                      class="card-text text-center text-primary fw-bold my-2"
+                      style="font-size: 0.9rem"
+                    >
+                      $85.000
+                    </p>
+                  </div>
+                  <button class="btn btn-primary btn-sm w-100">Agregar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <!-- Sección 3: Formulario de Sugerencia de Nuevos Productos -->
+    <section id="seccion3" class="container my-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+          <div class="card border shadow-sm p-4">
+            <!-- Título y subtítulo con clases de Bootstrap solicitadas -->
+            <h2 class="text-center mb-2">Sugerir Nuevo Producto</h2>
+            <p class="text-center lead mb-4">
+              Ayúdanos a expandir nuestro catálogo. Cuéntanos qué producto te
+              gustaría ver en la tienda.
+            </p>
+
+            <!-- Formulario configurado para el script de validación -->
+            <form
+              id="formularioContacto"
+              onsubmit="return validarFormulario();"
+              novalidate
+            >
+              <!-- Campo: Nombre del Producto -->
+              <div class="mb-3">
+                <label for="nombre-producto" class="form-label fw-semibold"
+                  >Nombre del Producto *</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="nombre-producto"
+                  placeholder="Ej. Consola portátil"
+                />
+                <div
+                  id="errorNombreProducto"
+                  class="form-text text-danger"
+                ></div>
+              </div>
+
+              <!-- Campo: Categoría (Selector) -->
+              <div class="mb-3">
+                <label for="categoria-producto" class="form-label fw-semibold"
+                  >Categoría del Producto *</label
+                >
+                <select
+                  class="form-select form-control"
+                  id="categoria-producto"
+                >
+                  <option value="" selected disabled>
+                    Selecciona una opción
+                  </option>
+                  <option value="comida">Comida</option>
+                  <option value="aseo">Aseo</option>
+                  <option value="electrodomesticos">Electrodomésticos</option>
+                  <option value="medicamentos">Medicamentos</option>
+                </select>
+                <div id="errorCategoria" class="form-text text-danger"></div>
+              </div>
+
+              <!-- Campo: Precio Estimado -->
+              <div class="mb-3">
+                <label for="precio-estimado" class="form-label fw-semibold"
+                  >Precio Estimado Sugerido ($) *</label
+                >
+                <input
+                  type="number"
+                  class="form-control"
+                  id="precio-estimado"
+                  placeholder="Ej. 120000"
+                />
+                <div id="errorPrecio" class="form-text text-danger"></div>
+              </div>
+
+              <!-- Campo: Correo Electrónico del Solicitante -->
+              <div class="mb-3">
+                <label for="correo-electronico" class="form-label fw-semibold"
+                  >Correo del Solicitante *</label
+                >
+                <input
+                  type="email"
+                  class="form-control"
+                  id="correo-electronico"
+                  placeholder="usuario@unicauca.edu.co"
+                />
+                <div id="errorCorreo" class="form-text text-danger"></div>
+              </div>
+
+              <!-- Campo: Requiere Envío Especial (Botones de opción Inline) -->
+              <div class="mb-3">
+                <label class="form-label d-block fw-semibold"
+                  >¿Requiere envío especial de fragilidad? *</label
+                >
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="envio-especial"
+                    id="envio-si"
+                    value="si"
+                  />
+                  <label class="form-check-label" for="envio-si">Sí</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="envio-especial"
+                    id="envio-no"
+                    value="no"
+                  />
+                  <label class="form-check-label" for="envio-no">No</label>
+                </div>
+                <div id="errorEnvio" class="form-text text-danger"></div>
+              </div>
+
+              <!-- Campo: Descripción o Justificación -->
+              <div class="mb-3">
+                <label for="descripcion-producto" class="form-label fw-semibold"
+                  >Descripción / Características *</label
+                >
+                <textarea
+                  class="form-control"
+                  id="descripcion-producto"
+                  rows="3"
+                  placeholder="Indica los detalles del producto que sugieres..."
+                ></textarea>
+                <div id="errorDescripcion" class="form-text text-danger"></div>
+              </div>
+
+              <!-- Botón de Envío alineado a la izquierda -->
+              <div class="d-flex justify-content-start mt-4">
+                <button type="submit" class="btn btn-primary px-4 py-2">
+                  Registrar Sugerencia
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pie de Página (Footer) -->
+    <footer class="bg-dark text-white py-4 mt-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Columna Izquierda: Derechos de Autor -->
+          <div class="col-12 col-md-6 text-center text-md-start mb-3 mb-md-0">
+            <p class="mb-0">
+              &copy; 2026 Mi Tienda. Todos los derechos reservados.
+            </p>
+            <small class="text-secondary"
+              >Universidad del Cauca - Laboratorio de Ingeniería del Software
+              III</small
+            >
+          </div>
+
+          <!-- Columna Derecha: Redes Sociales -->
+          <div class="col-12 col-md-6 text-center text-md-end">
+            <span class="me-3 text-secondary d-none d-sm-inline-block"
+              >Síguenos en redes:</span
+            >
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              class="text-white me-3 fs-5 text-decoration-none"
+              aria-label="Facebook"
+            >
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              class="text-white me-3 fs-5 text-decoration-none"
+              aria-label="Instagram"
+            >
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a
+              href="https://x.com"
+              target="_blank"
+              class="text-white me-3 fs-5 text-decoration-none"
+              aria-label="Twitter"
+            >
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              class="text-white fs-5 text-decoration-none"
+              aria-label="YouTube"
+            >
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Ventana Modal de Detalles del Producto -->
+    <div class="modal fade" id="modalProducto" tabindex="-1" aria-labelledby="modalProductoLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <!-- Clase custom-modal-content para los estilos personalizados del modal -->
+        <div class="modal-content custom-modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalProductoLabel">Detalles del Producto</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body text-center">
+            <img id="modalImg" src="" class="img-fluid mb-3" style="max-height: 200px; object-fit: contain;" alt="Imagen del Producto">
+            <h4 id="modalNombre" class="mb-2"></h4>
+            <p id="modalPrecio" class="text-primary fw-bold fs-5 mb-3"></p>
+            <p id="modalDesc" class="text-muted small px-3"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Agregar al Carrito</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Script JS de Toastify (Para dar funcionalidad al mensaje de éxito) -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+
+    <!-- Tu archivo personalizado de validación -->
+    <script src="validacion.js"></script>
+  </body>
+</html>
